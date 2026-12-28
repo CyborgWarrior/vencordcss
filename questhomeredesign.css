@@ -1,9 +1,9 @@
 /* Hide sponsor banner */
-.heroWrapper__955a3 {
+.heroWrapper_ZTJWQo {
     display: none;
 }
 /* hiding the top container with a transition to make the tiles just a bit smaller and less busy. */
-[id^="quest-tile-"] .container_b5b7aa {
+[id^="quest-tile-"] .container_CXA5dw {
     max-height: 0px;
     opacity: 0;
     overflow: hidden;
